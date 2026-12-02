@@ -386,3 +386,5 @@ android:gravity="center">
     </LinearLayout>
 
 </LinearLayout>
+
+</FrameLayout>
