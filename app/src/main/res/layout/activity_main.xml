@@ -306,13 +306,12 @@ android:textColor="#64748B"
 android:textSize="10sp"
 android:fontFamily="@font/inter_regular" />
 </LinearLayout>
-</LinearLayout>
-<View
-android:id="@+id/musicProgress"
-android:layout_width="match_parent"
-android:layout_height="2dp"
-android:layout_marginTop="6dp"
-android:background="#00FF88" />
+<FrameLayout
+android:layout_width="0dp"
+android:layout_height="0dp"
+android:visibility="gone">
+<View android:id="@+id/musicProgress" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone"/>
+</FrameLayout>
 </LinearLayout>
 </LinearLayout>
 </LinearLayout>
@@ -386,5 +385,4 @@ android:textStyle="bold" />
 </LinearLayout>
     </LinearLayout>
 </LinearLayout>
-
 </FrameLayout>
