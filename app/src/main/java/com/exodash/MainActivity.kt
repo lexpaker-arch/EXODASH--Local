@@ -178,9 +178,6 @@ class MainActivity : AppCompatActivity() {
         )
         bossButton.setOnClickListener { iniciarEscuta(isFollowUp = false) }
 
-        // Nome do carro (manual, sem auto-update) - seguro: depois do botao
-        atualizarNomeCarro()
-
         LogEventos.registrar(this, "onCreate: BOTAO EXO REGISTRADO")
         bossButton.setOnLongClickListener {
             abrirDialogoPergunta()
