@@ -72,6 +72,8 @@ class MainActivity : AppCompatActivity() {
     // BOSS
     private lateinit var bossButton: Button
     private lateinit var errorTriangle: View
+    private lateinit var skyBackground: SkyBackgroundView
+    private lateinit var skyBackgroundRight: SkyBackgroundView
     private var speechRecognizer: SpeechRecognizer? = null
     private var ouvindo = false
     private var emFollowUp = false // NOVO: Controla se estamos no modo contínuo
