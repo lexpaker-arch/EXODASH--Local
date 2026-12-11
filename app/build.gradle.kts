@@ -28,8 +28,8 @@ android {
         applicationId = "com.exodash"
         minSdk = 24
         targetSdk = 34
-        versionCode = 38
-        versionName = "3.3.3"
+        versionCode = 39
+        versionName = "3.3.4"
 
         ndk {
             abiFilters.clear()
