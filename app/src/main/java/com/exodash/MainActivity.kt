@@ -92,6 +92,15 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    private val skyRunnable = object : Runnable {
+        override fun run() {
+            if (isFinishing || isDestroyed) return
+            if (::skyBackground.isInitialized) skyBackground.atualizarSeNecessario()
+            if (::skyBackgroundRight.isInitialized) skyBackgroundRight.atualizarSeNecessario()
+            handler.postDelayed(this, 60_000)
+        }
+    }
+
     companion object {
         private const val REQ_AUDIO = 1001
     }
