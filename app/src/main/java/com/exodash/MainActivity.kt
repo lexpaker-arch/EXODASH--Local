@@ -138,6 +138,9 @@ class MainActivity : AppCompatActivity() {
         clockDate = findViewById(R.id.clockDate)
         clockDay = findViewById(R.id.clockDay)
         handler.post(runnable)
+        skyBackground = findViewById(R.id.skyBackground)
+        skyBackgroundRight = findViewById(R.id.skyBackgroundRight)
+        handler.post(skyRunnable)
 
         // Telemetria
         telSpeed = findViewById(R.id.telSpeed)
